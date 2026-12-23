@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--21223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![PR #5042](https://img.shields.io/badge/PR-%235042-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5042)
 
 **Problem Statement (Franz Baader, 1993 — RTA List of Open Problems #57):**
 > *Does there exist a semigroup theory (without constants in the equations) for which there is a reduced canonical term-rewriting system (with the right-hand side and subterms of the left in normal form) that is not length decreasing?*
